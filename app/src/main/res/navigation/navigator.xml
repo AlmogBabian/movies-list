@@ -1,0 +1,94 @@
+<?xml version="1.0" encoding="utf-8"?>
+<navigation xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    xmlns:tools="http://schemas.android.com/tools"
+    android:id="@+id/navigator"
+    app:startDestination="@id/homeScreenFragment">
+
+    <fragment
+        android:id="@+id/moviesListFragment"
+        android:name="com.example.movies_list.ui.MoviesListFragment"
+        android:label="My favorite movies"
+        tools:layout="@layout/fragment_movies_list">
+    <action
+        android:id="@+id/action_moviesListFragment_to_movieShowFragment"
+        app:destination="@id/movieShowFragment" />
+
+    <action
+        android:id="@+id/action_moviesListFragment_to_addMovieItemFragment"
+        app:destination="@id/addMovieItemFragment" />
+    </fragment>
+
+
+    <fragment
+        android:id="@+id/catalogFragment"
+        android:name="com.example.movies_list.ui.CatalogFragment"
+        android:label="catalog"
+        tools:layout="@layout/fragment_catalog" >
+        <action
+            android:id="@+id/action_catalogFragment_to_movieShowFragment"
+            app:destination="@id/movieShowFragment" />
+    </fragment>
+
+
+    <fragment
+        android:id="@+id/homeScreenFragment"
+        android:name="com.example.movies_list.ui.HomeScreenFragment"
+        android:label="home_screen"
+        tools:layout="@layout/home_screen">
+        <action
+            android:id="@+id/action_homeScreenFragment_to_addMovieItemFragment"
+            app:destination="@id/addMovieItemFragment"
+            app:popUpToInclusive="false" />
+        <action
+            android:id="@+id/action_homeScreenFragment_to_movieShowFragment"
+            app:destination="@id/movieShowFragment" />
+        <action
+            android:id="@+id/action_homeScreenFragment_to_catalogFragment"
+            app:destination="@id/catalogFragment" />
+        <action
+            android:id="@+id/action_homeScreenFragment_to_moviesListFragment"
+            app:destination="@id/moviesListFragment" />
+        <action
+            android:id="@+id/action_homeScreenFragment_to_profileFragment"
+            app:destination="@id/profileFragment" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/addMovieItemFragment"
+        android:name="com.example.movies_list.ui.AddMovieItemFragment"
+        android:label="add_movie_item_layout"
+        tools:layout="@layout/add_movie_item_layout">
+
+        <action
+            android:id="@+id/action_addMovieItemFragment_to_homeScreenFragment"
+            app:destination="@id/homeScreenFragment"
+            app:popUpTo="@id/homeScreenFragment"
+            app:popUpToInclusive="true" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/movieShowFragment"
+        android:name="com.example.movies_list.ui.MovieShowFragment"
+        android:label="movie_show_layout"
+        tools:layout="@layout/movie_show_layout">
+
+        <argument
+            android:name="fromCatalog"
+            app:argType="boolean"
+            android:defaultValue="false" />
+    </fragment>
+
+    <fragment
+        android:id="@+id/profileFragment"
+        android:name="com.example.movies_list.ui.ProfileFragment"
+        android:label="Profile"
+        tools:layout="@layout/profile" >
+        <action
+            android:id="@+id/action_profileFragment_to_homeScreenFragment"
+            app:destination="@id/homeScreenFragment" />
+    </fragment>
+
+
+
+</navigation>

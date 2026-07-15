@@ -1,0 +1,116 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:gravity="center_horizontal"
+    android:orientation="vertical"
+    android:background="@color/md_theme_onPrimaryFixed"
+    android:padding="24dp">
+
+    <ImageView
+        android:id="@+id/profileImage"
+        android:layout_width="200dp"
+        android:layout_height="200dp"
+        android:layout_marginBottom="16dp"
+        android:contentDescription="Profile_image"
+        android:scaleType="centerCrop"
+        android:padding="2dp"
+        android:background="@drawable/small_border"
+        android:src="@drawable/ic_launcher_foreground" />
+
+    <TextView
+        android:id="@+id/userName"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:text="@string/userNameExample"
+        android:textColor="@android:color/white"
+        android:textSize="20sp"
+        android:fontFamily="@font/play_sans_heb"
+        android:textStyle="bold" />
+
+    <TextView
+        android:id="@+id/bio"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:fontFamily="@font/play_sans_heb"
+        android:text="@string/bioExample"
+        android:textSize="18sp"
+        android:textColor="@android:color/white" />
+
+    <TextView
+        android:id="@+id/genre"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:text="@string/genreExample"
+        android:fontFamily="@font/play_sans_heb"
+        android:textSize="18sp"
+        android:textColor="@android:color/white" />
+
+
+    <EditText
+        android:id="@+id/hint1"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:hint="@string/userHint"
+        android:textColor="@android:color/white"
+        android:textSize="20sp"
+        android:textColorHint="@color/white"/>
+
+    <EditText
+        android:id="@+id/hint2"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="24dp"
+        android:hint="@string/bioHint"
+        android:textColor="@android:color/white"
+        android:textColorHint="@color/white"/>
+
+    <EditText
+        android:id="@+id/hint3"
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:layout_marginTop="15dp"
+        android:hint="@string/genreHint"
+        android:textColor="@android:color/white"
+        android:textSize="20sp"
+        android:textColorHint="@color/white"/>
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="50dp"
+        android:orientation="horizontal"
+        android:layout_marginTop="50dp">
+
+        <Button
+            android:id="@+id/button1"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="@string/button"
+            android:fontFamily="@font/heebo"
+            android:layout_marginEnd="10dp"
+            style="@style/AppButton.Filled.Modern">
+
+        </Button>
+
+
+        <Button
+            android:id="@+id/button2"
+            android:layout_width="0dp"
+            android:layout_height="match_parent"
+            android:layout_weight="1"
+            android:text="@string/editButton"
+            android:fontFamily="@font/heebo"
+            android:layout_marginStart="10dp"
+            style="@style/AppButton.Filled.Modern">
+
+        </Button>
+
+    </LinearLayout>
+
+
+</LinearLayout>

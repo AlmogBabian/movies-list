@@ -1,0 +1,58 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+
+    <string name="app_name">רשימת סרטים</string>
+    <string name="movie_title">שם הסרט</string>
+    <string name="rating">דירוג: %1$.1f/10</string>
+    <string name="search_movies">חיפוש סרטים</string>
+    <string name="no_results">אין תוצאות</string>
+    <string name="catalog">קטלוג</string>
+    <string name="fill_all_details">נא למלא את כל פרטי הסרט:</string>
+    <string name="enter_movie_name">נא להזין שם סרט:</string>
+    <string name="enter_release_year">נא להזין שנת יציאה:</string>
+    <string name="description">נא להזין תיאור קצר:</string>
+    <string name="enter_rating">נא להזין דירוג:</string>
+    <string name="pic">הזן תמונת עטיפה:</string>
+    <string name="save">שמור</string>
+    <string name="toast">נא למלא את כל השדות!</string>
+    <string name="place_for_rating">מקום לדירוג</string>
+    <string name="place_for_overview">מקום לתיאור</string>
+    <string name="movie_rating">דירוג הסרט: %1$.1f אחוז</string>
+    <string name="movie_overview">תיאור הסרט: %1$s</string>
+
+    <string name="dialog_title">אישור מחיקה</string>
+    <string name="dialog_message">האם את בטוחה שברצונך למחוק?</string>
+    <string name="answer1">כן</string>
+    <string name="answer2">לא</string>
+
+    <string name="dialogTitle">בתי קולנוע באזורך</string>
+    <string name="dialogMessage">האם תרצי לראות בתי קולנוע קרובים?</string>
+    <string name="positiviAnswer">כן</string>
+    <string name="negativeAnswer">לא</string>
+    <string name="toastMessage">לא נמצאה אפליקציית מפות</string>
+
+    <string name="dialogTitle2">אין הרשאה</string>
+    <string name="dialogMessage2">האם תרצי להזין מיקום ידנית?</string>
+
+    <string name="dialogTitle3">הזנת עיר</string>
+    <string name="message">חפש</string>
+
+    <string name="profile_username">שם משתמש: %1$s</string>
+    <string name="profile_bio">ביוגרפיה: %1$s</string>
+    <string name="profile_genre">ז׳אנר מועדף: %1$s</string>
+
+    <string name="movieListTitle">רשימת סרטים מועדפים</string>
+    <string name="buttonText1">הסרטים שלי</string>
+    <string name="buttonText2">קטלוג</string>
+    <string name="buttonText3">פרופיל</string>
+    <string name="buttonText4">בתי קולנוע קרובים</string>
+
+    <string name="buttonOption">שמור לסרטים שלי</string>
+    <string name="userHint">נא להזין שם משתמש:</string>
+    <string name="bioHint">נא להזין ביוגרפיה:</string>
+    <string name="genreHint">נא להזין ז׳אנר מועדף:</string>
+
+    <string name="button">שמור</string>
+    <string name="editButton">ערוך</string>
+
+</resources>
